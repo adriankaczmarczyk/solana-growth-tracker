@@ -1,18 +1,18 @@
 # Solana Growth Tracker
 
-Snapshot: `2026-12-06T15:43:17+00:00` · source: [DefiLlama](https://defillama.com/chain/Solana)
+Snapshot: `2026-12-07T19:42:08+00:00` · source: [DefiLlama](https://defillama.com/chain/Solana)
 
 ## Chain overview
 
 | Metric | Value | Change |
 |---|---|---|
-| Chain TVL | $4.13B | 7d -9.2% |
-| Chain TVL (30d) | $4.13B | 30d -21.5% |
-| DEX volume 24h | $2.23B | 7d/7d +39.4% |
-| DEX volume 7d | $11.79B |  |
-| Aggregator volume 24h | $902.91M | 7d/7d +33.2% |
-| Fees 24h | $6.81M |  |
-| Fees 30d | $240.08M |  |
+| Chain TVL | $4.20B | 7d -9.3% |
+| Chain TVL (30d) | $4.20B | 30d -20.4% |
+| DEX volume 24h | $1.20B | 7d/7d +42.4% |
+| DEX volume 7d | $12.04B |  |
+| Aggregator volume 24h | $442.39M | 7d/7d +42.6% |
+| Fees 24h | $5.81M |  |
+| Fees 30d | $237.19M |  |
 
 ## Fastest growing protocols
 
@@ -20,91 +20,91 @@ Momentum blends TVL, volume and fee growth into a single 0-100 score (50 = flat)
 
 | # | Protocol | Category | Score | Trend | TVL | Vol 30d | TVL 30d | Vol 7d/7d | Fees 30d |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | MetaMask Wallet | Wallets | 82.8 | breakout | - | $13.28M | - | +5.6% | +2983.9% |
-| 2 | Whalestreet | Dexs | 78.8 | breakout | - | $123.16M | - | +533.3% | - |
-| 3 | HumidiFi | Dexs | 75.9 | breakout | - | $450.07M | - | +69.3% | +213.6% |
-| 4 | Jupiter Lend DEX | Dexs | 75.7 | breakout | $33.95M | $586.20M | +42.3% | +175.0% | +127.6% |
-| 5 | ZeroFi | Dexs | 75.1 | breakout | - | $1.31B | - | +30.0% | - |
-| 6 | Neutral Trade | Onchain Capital Allocator | 74.4 | breakout | $18.23M | - | - | - | +226.7% |
-| 7 | Deriverse | Dexs | 73.8 | breakout | $412.21K | $1.23B | +41.2% | +104.3% | - |
-| 8 | Sanctum Reserve | Yield | 71.3 | breakout | $38.01M | $16.38M | -32.0% | +1473.5% | +299.8% |
-| 9 | SolFi V2 | Dexs | 71.0 | breakout | - | $1.17B | - | +34.0% | - |
-| 10 | PancakeSwap AMM V3 | Dexs | 68.7 | growing | $4.99M | $574.70M | - | +86.9% | +15.3% |
-| 11 | Manifest Trade | Dexs | 68.5 | growing | $9.27M | $2.29B | +78.2% | +7.1% | +230.9% |
-| 12 | Japan Staked SOL | Liquid Staking | 68.3 | growing | $15.48M | - | - | - | +131.8% |
-| 13 | Closer | Prediction Market | 68.1 | growing | - | $24.08M | - | -39.3% | +150.0% |
-| 14 | Scorch | Dexs | 63.4 | growing | $5.17M | $2.76B | +24.8% | +21.3% | - |
-| 15 | LI.FI DEX Aggregator | DEX Aggregator | 63.1 | growing | - | $113.06M | - | +23.9% | - |
-| 16 | Exponent Yield Exchange | Yield | 61.8 | growing | $43.67M | - | -4.7% | - | +267.7% |
-| 17 | Phoenix Spot | Dexs | 61.6 | growing | $603.64K | $235.63M | - | +1157.0% | -95.9% |
-| 18 | Futarchy AMM | Dexs | 60.6 | growing | $11.35M | $22.04M | - | +20.3% | +18.5% |
-| 19 | LaunchLab | Launchpad | 55.8 | flat | $927.07K | $145.68M | - | +46.1% | -8.1% |
-| 20 | Titan Exchange | DEX Aggregator | 55.7 | flat | - | $825.56M | - | +35.8% | - |
-| 21 | Jupiter Perpetual Exchange | Derivatives | 55.0 | flat | $509.98M | - | -23.0% | - | +83.0% |
-| 22 | Meteora DAMM V1 | Dexs | 54.8 | flat | $33.01M | $38.42M | -23.3% | +211.4% | -32.6% |
-| 23 | Save | Lending | 54.7 | flat | $51.17M | - | -28.8% | - | +715.8% |
-| 24 | BisonFi | Dexs | 53.9 | flat | $20.29M | $4.96B | -1.7% | +53.2% | - |
-| 25 | DFlow Aggregator | DEX Aggregator | 53.1 | flat | - | $3.90B | - | +39.4% | - |
+| 1 | HadronFi | Dexs | 97.5 | breakout | $2.18M | $149.78M | - | +237.7% | - |
+| 2 | Whalestreet | Dexs | 88.3 | breakout | - | $135.38M | - | +675.8% | - |
+| 3 | ZeroFi | Dexs | 80.7 | breakout | - | $1.30B | - | +51.0% | - |
+| 4 | SolFi V2 | Dexs | 76.6 | breakout | - | $1.16B | - | +51.9% | - |
+| 5 | Jupiter Lend DEX | Dexs | 75.2 | breakout | $33.96M | $561.83M | +42.4% | +179.6% | +148.0% |
+| 6 | HumidiFi | Dexs | 74.7 | breakout | - | $471.84M | - | +51.5% | +333.4% |
+| 7 | Neutral Trade | Onchain Capital Allocator | 74.2 | breakout | $18.22M | - | - | - | +191.7% |
+| 8 | Deriverse | Dexs | 73.4 | breakout | $415.51K | $1.24B | +40.4% | +99.0% | - |
+| 9 | Sanctum Reserve | Yield | 70.9 | breakout | $37.25M | $16.41M | -32.9% | +1435.5% | +301.5% |
+| 10 | LI.FI DEX Aggregator | DEX Aggregator | 70.4 | breakout | - | $112.81M | - | +36.9% | - |
+| 11 | Scorch | Dexs | 68.8 | growing | $5.72M | $2.76B | +37.1% | +34.9% | - |
+| 12 | Japan Staked SOL | Liquid Staking | 68.1 | growing | $15.30M | - | - | - | +122.2% |
+| 13 | Manifest Trade | Dexs | 67.5 | growing | $9.18M | $2.28B | +69.2% | +3.0% | +167.5% |
+| 14 | PancakeSwap AMM V3 | Dexs | 67.1 | growing | $5.00M | $562.70M | - | +80.0% | +12.1% |
+| 15 | Closer | Prediction Market | 64.3 | growing | - | $24.56M | - | -62.8% | +152.4% |
+| 16 | Exponent Yield Exchange | Yield | 61.8 | growing | $43.61M | - | -4.8% | - | +238.1% |
+| 17 | Phoenix Spot | Dexs | 61.5 | growing | $603.21K | $236.64M | - | +495.7% | -95.9% |
+| 18 | Futarchy AMM | Dexs | 60.4 | growing | $11.48M | $21.97M | - | +14.4% | +20.4% |
+| 19 | Titan Exchange | DEX Aggregator | 58.8 | growing | - | $819.69M | - | +45.1% | - |
+| 20 | DFlow Aggregator | DEX Aggregator | 56.4 | flat | - | $3.84B | - | +51.1% | - |
+| 21 | Meteora DAMM V1 | Dexs | 56.2 | flat | $33.79M | $40.50M | -24.1% | +248.5% | -29.5% |
+| 22 | Jupiter Perpetual Exchange | Derivatives | 55.9 | flat | $522.11M | - | -21.0% | - | +84.1% |
+| 23 | LaunchLab | Launchpad | 55.4 | flat | $930.91K | $136.70M | - | +69.7% | -12.6% |
+| 24 | Save | Lending | 55.3 | flat | $51.41M | - | -27.9% | - | +734.4% |
+| 25 | Phoenix Perp | Derivatives | 55.2 | flat | $25.49M | - | +9.4% | - | +1.9% |
 
 ## Largest protocols by TVL
 
 | # | Protocol | Category | TVL | 1d | 7d | 30d |
 |---|---|---|---|---|---|---|
-| 1 | Kamino Lend | Lending | $1.00B | +3.1% | -10.8% | -15.7% |
-| 2 | Jupiter Lend | Lending | $885.48M | +2.7% | -6.5% | -5.0% |
-| 3 | Sanctum Validator LSTs | Liquid Staking | $843.10M | +12.1% | -32.7% | -47.1% |
-| 4 | Raydium AMM | Dexs | $672.02M | +3.9% | -12.4% | -34.0% |
-| 5 | Jito Liquid Staking | Liquid Staking | $608.37M | +13.3% | -14.5% | -34.1% |
-| 6 | Binance Staked SOL | Liquid Staking | $558.26M | +8.0% | -23.0% | -43.2% |
-| 7 | Jupiter Perpetual Exchange | Derivatives | $509.98M | +6.9% | -10.1% | -23.0% |
-| 8 | Sentora Curator | Risk Curators | $347.55M | +2.0% | -7.6% | -7.1% |
-| 9 | CCIP | Bridge | $287.07M | +5.2% | -4.6% | +8.2% |
-| 10 | Jupiter Staked SOL | Liquid Staking | $286.13M | +7.7% | -24.6% | -37.8% |
-| 11 | Huma | RWA | $227.15M | -3.0% | +1.6% | +0.6% |
-| 12 | PumpSwap | Dexs | $207.12M | +2.8% | -14.0% | -33.5% |
-| 13 | Orca DEX | Dexs | $205.76M | +1.8% | -9.7% | -28.0% |
-| 14 | Solstice | Basis Trading | $187.51M | +0.0% | -6.8% | -6.7% |
-| 15 | Marinade Native | Staking Pool | $154.75M | +8.5% | -15.1% | -52.3% |
-| 16 | Drift Staked SOL | Liquid Staking | $140.35M | +12.8% | -19.1% | -44.2% |
-| 17 | Marinade Liquid Staking | Liquid Staking | $134.20M | +12.3% | -13.9% | -34.4% |
-| 18 | DFDV Staked SOL | Liquid Staking | $132.49M | +12.8% | -13.5% | -30.9% |
-| 19 | Sanctum Infinity | Dexs | $111.08M | +10.9% | -15.9% | -34.7% |
-| 20 | Meteora DLMM | Dexs | $110.73M | +5.9% | -2.2% | -21.9% |
-| 21 | Phantom SOL | Liquid Staking | $101.21M | +13.2% | -13.7% | -31.3% |
-| 22 | The Vault Liquid Staking | Liquid Staking | $78.66M | +12.5% | -16.1% | -33.4% |
-| 23 | JPool | Liquid Staking | $77.99M | +11.7% | -13.5% | -30.2% |
-| 24 | Phase Delegation | Liquid Staking | $67.62M | +12.2% | -13.3% | -32.2% |
-| 25 | Marinade Select | Staking Pool | $60.65M | +12.8% | -13.7% | -38.6% |
+| 1 | Kamino Lend | Lending | $1.00B | -0.7% | -9.8% | -15.3% |
+| 2 | Jupiter Lend | Lending | $883.50M | -1.1% | -7.3% | -4.6% |
+| 3 | Sanctum Validator LSTs | Liquid Staking | $821.79M | -4.0% | -34.4% | -48.2% |
+| 4 | Raydium AMM | Dexs | $689.10M | +2.5% | -11.5% | -31.3% |
+| 5 | Jito Liquid Staking | Liquid Staking | $601.25M | -2.8% | -15.7% | -34.5% |
+| 6 | Binance Staked SOL | Liquid Staking | $536.93M | -5.3% | -26.3% | -44.9% |
+| 7 | Jupiter Perpetual Exchange | Derivatives | $522.11M | +0.6% | -9.0% | -21.0% |
+| 8 | Sentora Curator | Risk Curators | $351.20M | +1.2% | -6.5% | -6.1% |
+| 9 | CCIP | Bridge | $291.78M | +0.6% | -3.2% | +10.0% |
+| 10 | Jupiter Staked SOL | Liquid Staking | $283.61M | -4.0% | -24.6% | -37.7% |
+| 11 | Huma | RWA | $232.82M | +1.6% | +2.2% | +3.4% |
+| 12 | PumpSwap | Dexs | $212.03M | +2.4% | -13.7% | -30.3% |
+| 13 | Orca DEX | Dexs | $203.54M | -1.1% | -11.7% | -27.9% |
+| 14 | Solstice | Basis Trading | $187.51M | -0.0% | -6.6% | -6.8% |
+| 15 | Marinade Native | Staking Pool | $153.06M | -2.3% | -16.4% | -52.5% |
+| 16 | Marinade Liquid Staking | Liquid Staking | $131.86M | -4.4% | -15.7% | -34.4% |
+| 17 | DFDV Staked SOL | Liquid Staking | $131.56M | -2.5% | -14.6% | -31.0% |
+| 18 | Drift Staked SOL | Liquid Staking | $128.90M | -9.8% | -26.1% | -48.4% |
+| 19 | Meteora DLMM | Dexs | $112.50M | +1.6% | -1.1% | -20.3% |
+| 20 | Sanctum Infinity | Dexs | $109.70M | -3.4% | -17.2% | -34.8% |
+| 21 | Phantom SOL | Liquid Staking | $100.13M | -2.3% | -15.0% | -31.4% |
+| 22 | The Vault Liquid Staking | Liquid Staking | $78.23M | -2.4% | -15.5% | -33.2% |
+| 23 | JPool | Liquid Staking | $77.09M | -3.0% | -14.7% | -30.6% |
+| 24 | Phase Delegation | Liquid Staking | $66.92M | -2.5% | -14.6% | -32.2% |
+| 25 | Marinade Select | Staking Pool | $60.23M | -2.5% | -14.6% | -38.6% |
 
 ## Highest volume protocols
 
 | # | Protocol | Volume 24h | Volume 30d | Vol 7d/7d | Fees 24h |
 |---|---|---|---|---|---|
-| 1 | Jupiter Aggregator | $573.37M | $10.78B | +36.9% | - |
-| 2 | BisonFi | $327.56M | $4.96B | +53.2% | - |
-| 3 | Orca DEX | $289.85M | $6.90B | +89.7% | $225.16K |
-| 4 | Meteora DLMM | $219.99M | $4.36B | +75.1% | $359.15K |
-| 5 | DFlow Aggregator | $218.02M | $3.90B | +39.4% | - |
-| 6 | Scorch | $185.75M | $2.76B | +21.3% | - |
-| 7 | Raydium AMM | $162.16M | $4.51B | +23.4% | $208.03K |
-| 8 | PumpSwap | $139.23M | $5.01B | +23.1% | $1.19M |
-| 9 | SolFi V2 | $87.45M | $1.17B | +34.0% | - |
-| 10 | Jupiterz | $73.44M | $1.29B | +22.9% | $14.22K |
-| 11 | pump.fun | $68.91M | $2.83B | -14.2% | $867.13K |
-| 12 | Deriverse | $52.82M | $1.23B | +104.3% | - |
-| 13 | ZeroFi | $51.98M | $1.31B | +30.0% | - |
-| 14 | OKX Swap | $51.41M | $1.26B | -2.7% | - |
-| 15 | GoonFi | $46.46M | $1.17B | +15.9% | - |
-| 16 | Manifest Trade | $43.76M | $2.29B | +7.1% | $527 |
-| 17 | Titan Exchange | $41.70M | $825.56M | +35.8% | - |
-| 18 | HumidiFi | $33.33M | $450.07M | +69.3% | $4.17K |
-| 19 | Whalestreet | $31.39M | $123.16M | +533.3% | - |
-| 20 | Axiom | $19.51M | $859.56M | +4.0% | $267.76K |
-| 21 | PancakeSwap AMM V3 | $15.64M | $574.70M | +86.9% | $6.88K |
-| 22 | fomo Wallet | $14.89M | $991.87M | +16.4% | $97.32K |
-| 23 | HadronFi | $12.96M | $39.73M | - | - |
-| 24 | Archer Exchange | $12.45M | $418.56M | -51.6% | - |
-| 25 | pump.fun Mobile App | $9.74M | $333.74M | -12.6% | $55.01K |
+| 1 | Jupiter Aggregator | $270.07M | $10.68B | +44.0% | $65.24K |
+| 2 | Orca DEX | $232.58M | $6.86B | +91.6% | $171.85K |
+| 3 | BisonFi | $171.58M | $4.96B | +63.2% | - |
+| 4 | Raydium AMM | $168.45M | $4.49B | +27.2% | $230.72K |
+| 5 | Meteora DLMM | $122.75M | $4.36B | +78.5% | $210.07K |
+| 6 | PumpSwap | $117.30M | $5.04B | +9.2% | $1.05M |
+| 7 | DFlow Aggregator | $113.04M | $3.84B | +51.1% | - |
+| 8 | pump.fun | $70.86M | $2.79B | -15.8% | $907.23K |
+| 9 | Scorch | $67.10M | $2.76B | +34.9% | - |
+| 10 | Deriverse | $55.97M | $1.24B | +99.0% | - |
+| 11 | Manifest Trade | $48.12M | $2.28B | +3.0% | $414 |
+| 12 | Jupiterz | $34.82M | $1.29B | +29.6% | $14.46K |
+| 13 | ZeroFi | $34.40M | $1.30B | +51.0% | - |
+| 14 | SolFi V2 | $30.24M | $1.16B | +51.9% | - |
+| 15 | OKX Swap | $26.83M | $1.21B | +13.1% | - |
+| 16 | Byreal | $25.34M | $125.45M | +66.0% | $2.85K |
+| 17 | GoonFi | $24.09M | $1.17B | +16.9% | - |
+| 18 | HumidiFi | $22.19M | $471.84M | +51.5% | $1.03K |
+| 19 | Titan Exchange | $19.67M | $819.69M | +45.1% | - |
+| 20 | Whalestreet | $17.94M | $135.38M | +675.8% | - |
+| 21 | Axiom | $17.56M | $840.02M | -0.3% | $256.69K |
+| 22 | fomo Wallet | $15.10M | $968.05M | +12.0% | $87.71K |
+| 23 | Archer Exchange | $9.86M | $418.37M | -39.4% | - |
+| 24 | QuantumAMM | $8.88M | $106.80M | - | - |
+| 25 | HadronFi | $8.32M | $149.78M | +237.7% | - |
 
 ---
 
